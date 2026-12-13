@@ -2,73 +2,19 @@
     "available": true,
     "username": "NaguioMervina",
     "profile_url": "https://gitlab.com/NaguioMervina",
-    "generated_at": "2026-12-12T00:22:16.978Z",
-    "total": 1275,
-    "active_days": 277,
+    "generated_at": "2026-12-13T06:15:14.486Z",
+    "total": 1274,
+    "active_days": 276,
     "longest_streak": 24,
     "busiest_day": {
         "date": "2026-01-13",
         "label": "Jan 13, 2026",
         "count": 41
     },
-    "range_label": "Dec 13, 2025 - Dec 12, 2026",
+    "range_label": "Dec 14, 2025 - Dec 13, 2026",
     "weeks": [
         {
             "month": "Dec",
-            "days": [
-                {
-                    "date": "2025-12-07",
-                    "label": "Dec 7, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-08",
-                    "label": "Dec 8, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-09",
-                    "label": "Dec 9, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-10",
-                    "label": "Dec 10, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-11",
-                    "label": "Dec 11, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-12",
-                    "label": "Dec 12, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": false
-                },
-                {
-                    "date": "2025-12-13",
-                    "label": "Dec 13, 2025",
-                    "count": 0,
-                    "level": 0,
-                    "visible": true
-                }
-            ]
-        },
-        {
-            "month": null,
             "days": [
                 {
                     "date": "2025-12-14",
@@ -2872,6 +2818,60 @@
                     "count": 0,
                     "level": 0,
                     "visible": true
+                }
+            ]
+        },
+        {
+            "month": null,
+            "days": [
+                {
+                    "date": "2026-12-13",
+                    "label": "Dec 13, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": true
+                },
+                {
+                    "date": "2026-12-14",
+                    "label": "Dec 14, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
+                },
+                {
+                    "date": "2026-12-15",
+                    "label": "Dec 15, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
+                },
+                {
+                    "date": "2026-12-16",
+                    "label": "Dec 16, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
+                },
+                {
+                    "date": "2026-12-17",
+                    "label": "Dec 17, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
+                },
+                {
+                    "date": "2026-12-18",
+                    "label": "Dec 18, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
+                },
+                {
+                    "date": "2026-12-19",
+                    "label": "Dec 19, 2026",
+                    "count": 0,
+                    "level": 0,
+                    "visible": false
                 }
             ]
         }
