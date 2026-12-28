@@ -117,11 +117,11 @@ export default function Portfolio() {
 
     const heroSummary = profile.bio || 'I build clean, dependable web applications with a focus on practical delivery and maintainable systems.';
     const heroTagline = profile.tagline || 'Full Stack Developer';
-    const personName = profile.user.name || 'Mervina Naguio';
+    const personName = profile.user.name || 'Mervin Naguio';
 
     useEffect(() => {
-        document.title = `${personName} - ${heroTagline}`;
-    }, [heroTagline, personName]);
+        document.title = `${personName} | SME & Full Stack Developer at KumoSoft Inc.`;
+    }, [personName]);
 
     useEffect(() => {
         if (cooldown <= 0) return;
@@ -233,8 +233,13 @@ export default function Portfolio() {
                                     <p className="text-base text-slate-600 dark:text-slate-300">
                                         Building enterprise software with modern engineering practices and responsible AI integration.
                                     </p>
-                                    <h1 className="max-w-4xl text-5xl font-semibold tracking-tight text-balance text-slate-950 sm:text-6xl xl:text-7xl dark:text-white">
-                                        {heroTagline}
+                                    <h1 className="max-w-4xl text-slate-950 dark:text-white">
+                                        <span className="block text-5xl font-semibold tracking-tight text-balance sm:text-6xl xl:text-7xl">
+                                            {personName}
+                                        </span>
+                                        <span className="mt-4 block text-2xl leading-snug font-medium tracking-tight text-balance text-slate-600 sm:text-3xl dark:text-slate-300">
+                                            {heroTagline} at KumoSoft Inc.
+                                        </span>
                                     </h1>
                                     <p className="max-w-2xl text-base leading-8 text-slate-600 sm:text-lg dark:text-slate-300">{heroSummary}</p>
                                 </div>
@@ -1094,21 +1099,38 @@ function techTags(stack: string | null | undefined): string[] {
         : [];
 }
 
+function parseDateOnly(date: string): Date {
+    const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(date);
+
+    if (match) {
+        return new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+    }
+
+    return new Date(date);
+}
+
 function formatDate(date: string | null | undefined): string {
     if (!date) {
         return 'Present';
     }
 
-    return new Date(date).toLocaleDateString('en-US', {
+    const parsed = parseDateOnly(date);
+
+    if (Number.isNaN(parsed.getTime())) {
+        return date;
+    }
+
+    return parsed.toLocaleDateString('en-US', {
         month: 'short',
         year: 'numeric',
+        timeZone: 'UTC',
     });
 }
 
 function calculateYearsExperience(experiences: Experience[]): number {
     const workStartDates = experiences
         .filter((experience) => experience.type === 'work' && experience.start_date)
-        .map((experience) => new Date(experience.start_date))
+        .map((experience) => parseDateOnly(experience.start_date))
         .filter((date) => !Number.isNaN(date.getTime()))
         .sort((left, right) => left.getTime() - right.getTime());
 

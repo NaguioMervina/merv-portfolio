@@ -1,2 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
+
+Sitemap: https://merv-portfolio.vercel.app/sitemap.xml

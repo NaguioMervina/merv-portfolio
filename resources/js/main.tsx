@@ -10,6 +10,9 @@ if (!root) {
     throw new Error('Root element not found.');
 }
 
+// Replace the crawlable fallback in #root so React content never duplicates it.
+root.replaceChildren();
+
 createRoot(root).render(
     <>
         <Portfolio />
